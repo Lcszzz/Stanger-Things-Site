@@ -127,5 +127,20 @@ scrollTrigger: {
 
 // letras surgindo//
 
-  
+
+
+  gsap.from (split.chars,{
+
+    opacity: 0,
+    y:100,
+    autoAlpha:0,
+    stagger:0.05,
+
+    
+    
+
+
+
+
+  })
  
