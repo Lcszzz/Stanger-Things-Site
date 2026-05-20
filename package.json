@@ -1,0 +1,25 @@
+{
+  "name": "stanger-things-site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lcszzz/Stanger-Things-Site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Lcszzz/Stanger-Things-Site/issues"
+  },
+  "homepage": "https://github.com/Lcszzz/Stanger-Things-Site#readme",
+  "devDependencies": {
+    "prettier": "^3.8.3"
+  }
+}
